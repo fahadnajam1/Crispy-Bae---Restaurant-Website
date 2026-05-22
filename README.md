@@ -20,8 +20,7 @@ bash# Clone the repo
 git clone https://github.com/fahadnajam1/crispy-bae.git
 
 # Open in browser
-# No build step needed — just open index.html
-Or drop the folder into VS Code and use Live Server.
+https://crispybae.netlify.app/
 
 📁 Project Structure
 crispy-bae/
